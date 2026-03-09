@@ -11,23 +11,7 @@ export function Produtos() {
   const [products, setProducts] = useState(() => {
     // Carrega produtos do localStorage na inicialização
     const savedProducts = localStorage.getItem('produtos');
-    return savedProducts ? JSON.parse(savedProducts) : [
-      {
-        id: 1,
-        name: "Banner 2x1m",
-        price: "R$ 80.00",
-      },
-      {
-        id: 2,
-        name: "Adesivo Vinil",
-        price: "R$ 25.00",
-      },
-      {
-        id: 3,
-        name: "Placa ACM",
-        price: "R$ 150.00",
-      },
-    ];
+    return savedProducts ? JSON.parse(savedProducts) : [];
   });
 
   const [searchTerm, setSearchTerm] = useState("");

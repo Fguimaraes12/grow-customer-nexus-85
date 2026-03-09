@@ -9,42 +9,12 @@ import { FaturaModal } from "./modals/FaturaModal";
 export function Relatorios() {
   const [expenses, setExpenses] = useState(() => {
     const savedExpenses = localStorage.getItem('despesas');
-    return savedExpenses ? JSON.parse(savedExpenses) : [
-      {
-        id: 1,
-        title: "Material de impressão",
-        client: "João Silva",
-        date: "2024-06-01",
-        value: "- R$ 250,00",
-      },
-      {
-        id: 2,
-        title: "Energia elétrica",
-        client: "Maria Santos",
-        date: "2024-06-03",
-        value: "- R$ 180,00",
-      },
-    ];
+    return savedExpenses ? JSON.parse(savedExpenses) : [];
   });
 
   const [revenues, setRevenues] = useState(() => {
     const savedRevenues = localStorage.getItem('faturas');
-    return savedRevenues ? JSON.parse(savedRevenues) : [
-      {
-        id: 1,
-        title: "Banner personalizado",
-        client: "João Silva",
-        date: "2024-06-02",
-        value: "+ R$ 120,00",
-      },
-      {
-        id: 2,
-        title: "Adesivos diversos",
-        client: "Maria Santos",
-        date: "2024-06-04",
-        value: "+ R$ 85,00",
-      },
-    ];
+    return savedRevenues ? JSON.parse(savedRevenues) : [];
   });
 
   const [despesaModalOpen, setDespesaModalOpen] = useState(false);

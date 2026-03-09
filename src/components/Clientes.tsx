@@ -11,24 +11,7 @@ export function Clientes() {
   const [clients, setClients] = useState(() => {
     // Carrega clientes do localStorage na inicialização
     const savedClients = localStorage.getItem('clientes');
-    return savedClients ? JSON.parse(savedClients) : [
-      {
-        id: 1,
-        name: "João Silva",
-        phone: "(85) 99999-9999",
-        address: "Rua A, 123, Fortaleza-CE",
-        totalSpent: "R$ 120.00",
-        orders: 1,
-      },
-      {
-        id: 2,
-        name: "Maria Santos",
-        phone: "(85) 88888-8888",
-        address: "Av. B, 456, Fortaleza-CE",
-        totalSpent: "R$ 85.00",
-        orders: 1,
-      },
-    ];
+    return savedClients ? JSON.parse(savedClients) : [];
   });
 
   const [searchTerm, setSearchTerm] = useState("");
